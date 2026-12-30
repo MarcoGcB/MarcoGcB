@@ -1,5 +1,5 @@
 # ¡Hola! Soy Marco Conforme 👋      [Ver Portafolio](https://portafolio-eta-ten-74.vercel.app/)
-### 🚀 Desarrollador Full Stack Junior
+### Desarrollador Full Stack Junior
 
 <p align="center">
   <img src="https://vortex.accuweather.com/adc2010/images/landing/radar-loop.gif" alt="Banner Animado" width="100%" style="border-radius: 8px; max-height: 250px; object-fit: cover;"/>
@@ -32,7 +32,7 @@ Aquí hay un vistazo a algunas de las cosas que he estado construyendo:
 
 | Proyecto | Descripción | Tecnologías | Demo |
 | :--- | :--- | :--- | :---: |
-| **✨ INVENFLOW** | Un sistema de Gestión de Inventario con Exportaciones CSV, PDF). | `laravel` | [Ver Código](https://github.com/MarcoGcB/Sistema-de-Gestion-de-Inventario.git) |
+| **✨ INVENFLOW** | Un sistema de Gestión de Inventario con Exportaciones CSV, PDF). | `laravel` | [Ver Demo](https://www.youtube.com/watch?v=hHBQNU487xI) |
 | **💖 Love Memories App** | Aplicación web romántica con uso de una **API moderna (Supabase)** en un proyecto web sencillo, integrando almacenamiento, sincronización en tiempo real y visualización interactiva.). | `HTML`, `JAVASCRIPT`, `SUPABASE`, `CSS`,`Three.js` | [Ver Código](https://github.com/MarcoGcB/2-Meses.git) |
 
 ---
