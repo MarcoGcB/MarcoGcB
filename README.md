@@ -36,7 +36,7 @@ Aquí hay un vistazo a algunas de las cosas que he estado construyendo:
 | **💖 Love Memories App** | Aplicación web romántica con uso de una **API moderna (Supabase)** en un proyecto web sencillo, integrando almacenamiento, sincronización en tiempo real y visualización interactiva.). | `HTML`, `JAVASCRIPT`, `SUPABASE`, `CSS`,`Three.js` | [Ver Código](https://github.com/MarcoGcB/2-Meses.git) |
 | **✨ Inventario con QR en Flutter** | Sistema multiplataforma de gestión de inventario y ventas desarrollado con Flutter y Dart. Integra escaneo de códigos QR y de barras, control de existencias y sincronización de datos entre una base de datos local y Supabase, con soporte para operaciones sin conexión a internet.). | `FLUTTER`, `DART`, `SUPABASE` | [Ver Demo](https://www.youtube.com/watch?v=C5LzxO8hKwo) |
 | **✨ GFC — Remodelación y electricidad** | Diseñar y publicar sitio web para empresa de construcción y servicios eléctricos en West Orange, Nueva Jersey. Enfocado en captar clientes locales y mostrar servicios de forma clara). | `HTML`, `JAVASCRIPT`, `CSS`, ETC | [Ver Web](https://companyelectri.vercel.app/) |
-| **💖 GALAXY** | Aplicación web romántica interactiva con mensajes ocultos). | `HTML`, `JAVASCRIPT`, `CSS`,`Three.js`, ETC | [Ver web](https://galaxy-delta-indol.vercel.app/) |
+| **💖 GALAXY** | Aplicación web romántica interactiva con mensajes ocultos). | `HTML`, `JAVASCRIPT`, `CSS`,`Three.js`, ETC | [Ver Web](https://galaxy-delta-indol.vercel.app/) |
 
 ---
 
@@ -48,7 +48,7 @@ Aquí hay un vistazo a algunas de las cosas que he estado construyendo:
   <a href="mailto:marcocbfullsta@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://portafolio-eta-ten-74.vercel.app/" target="_blank">
+  <a href="https://portafoliomarco.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
